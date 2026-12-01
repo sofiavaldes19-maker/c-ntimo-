@@ -114,9 +114,11 @@ h1, h2, h3 { font-family: var(--display); margin: 0; text-wrap: balance; }
   display: grid; grid-template-rows: auto 1fr auto; padding: 4px 3px; min-height: 0; overflow: hidden;
 }
 .carta .cat { font-size: 8.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; line-height: 1.1; }
-.carta .big { font-family: var(--display); font-weight: 800; font-size: calc(var(--w) * .46); line-height: 1; align-self: center; }
-.carta .nm { font-size: 10px; font-weight: 700; line-height: 1.15; color: #262a3a; }
-.carta .amt { font-size: 9px; color: #5b6075; line-height: 1.15; }
+.carta .big { font-family: var(--display); font-weight: 800; font-size: calc(var(--w) * .42); line-height: 1; align-self: center; }
+.carta .inner > span:last-child { display: block; line-height: 1.1; }
+.carta .inner > span:last-child br { display: none; }
+.carta .nm { display: block; font-size: 10px; font-weight: 700; line-height: 1.1; color: #262a3a; overflow-wrap: anywhere; -webkit-hyphens: auto; hyphens: auto; }
+.carta .amt { display: block; font-size: 9px; color: #5b6075; line-height: 1.15; }
 .c-g { --cc: var(--ahorro); } .c-b { --cc: var(--necesidad); } .c-r { --cc: var(--gusto); }
 .c-y { --cc: #c48a0c; background: var(--ingreso); }
 .c-k { background: conic-gradient(var(--ahorro) 0 25%, var(--necesidad) 0 50%, var(--gusto) 0 75%, var(--ingreso) 0); }
